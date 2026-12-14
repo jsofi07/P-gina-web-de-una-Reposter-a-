@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Caramel — Pastelería &amp; Cafetería Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-ribbon">
+    Horneado artesanal cada mañana · Envíos sin costo en pedidos mayores a $450 MXN
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <path d="M6 21C6 15 10.5 11 16 11C21.5 11 26 15 26 21H6Z" fill="#B85D3B" stroke="#2E1D16" stroke-width="1.5"/>
+            <path d="M4 21H28V24C28 25.1 27.1 26 26 26H6C4.9 26 4 25.1 4 24V21Z" fill="#C59B5F" stroke="#2E1D16" stroke-width="1.5"/>
+            <circle cx="16" cy="8.5" r="2.5" fill="#9B3646" stroke="#2E1D16" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <strong>Maison Caramel</strong>
+          <span>Pastelería &amp; Cafetería</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#vitrina">Vitrina &amp; Café</a></li>
+        <li><a href="#especial-dana">Especial Dana</a></li>
+        <li><a href="#taller">Taller de Pasteles</a></li>
+      </ul>
+
+      <button class="cart-btn" id="openCartBtn" type="button">
+        <span>Cajita Dulce</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Banner Principal Pastelería / Cafetería -->
+    <section class="hero-banner">
+      <div class="hero-frame">
+        <div class="hero-copy">
+          <div class="hero-tag">Maison de Pâtisserie &amp; Café · Est. 1924</div>
+          <h1>
+            El aroma del café recién molido y
+            <span class="script-accent">repostería de autor</span>
+          </h1>
+          <p>
+            Hojaldres dorados a la mantequilla, tartas de temporada, café de especialidad tostado en casa y nuestra creación exclusiva sin gluten pensada especialmente para Dana.
+          </p>
+          <div class="hero-actions">
+            <a href="#vitrina" class="btn-primary">Explorar Vitrina &amp; Café</a>
+            <a href="#especial-dana" class="btn-secondary">Ver Postre "Para Dana"</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg width="320" height="250" viewBox="0 0 320 250" fill="none">
+            <!-- Plato vintage -->
+            <ellipse cx="160" cy="212" rx="135" ry="22" fill="#E5D1B0" stroke="#C59B5F" stroke-width="2"/>
+            <ellipse cx="160" cy="209" rx="108" ry="15" fill="#FAF4EB" stroke="#C59B5F" stroke-width="1"/>
+            <!-- Taza de café con vapor -->
+            <g class="steam">
+              <path d="M82 95C78 83 88 76 84 64" stroke="#E8DDD0" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M98 92C94 80 104 72 100 60" stroke="#E8DDD0" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+            <path d="M122 126C136 126 142 135 142 145C142 155 135 162 122 162" stroke="#FFF9F0" stroke-width="5" stroke-linecap="round"/>
+            <path d="M58 118H124V154C124 172 109 185 91 185C73 185 58 172 58 154V118Z" fill="#FFF9F0" stroke="#C59B5F" stroke-width="2"/>
+            <ellipse cx="91" cy="118" rx="33" ry="8" fill="#5A3322"/>
+            <path d="M84 118C86 114 91 114 91 118C91 114 96 114 98 118C98 122 91 125 91 125C91 125 84 122 84 118Z" fill="#FAF4EB"/>
+            <!-- Tarta de chocolate y fresas -->
+            <rect x="145" y="152" width="118" height="46" rx="8" fill="#3B2118" stroke="#24130D" stroke-width="2"/>
+            <path d="M145 166H263" stroke="#FFF8EE" stroke-width="5"/>
+            <path d="M145 180H263" stroke="#8E3524" stroke-width="4"/>
+            <path d="M143 152C143 146 265 146 265 152C265 158 252 161 245 156C238 162 225 162 218 156C211 162 198 162 191 156C184 162 171 162 164 156C157 161 143 158 143 152Z" fill="#24120C"/>
+            <!-- Fresas arriba -->
+            <path d="M174 148C174 137 183 131 188 131C193 131 202 137 202 148C202 154 174 154 174 148Z" fill="#B52B3B"/>
+            <path d="M181 131L188 136L195 131" stroke="#4D6B45" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M206 148C206 137 215 131 220 131C225 131 234 137 234 148C234 154 206 154 206 148Z" fill="#B52B3B"/>
+            <path d="M213 131L220 136L227 131" stroke="#4D6B45" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <span class="hero-caption">Servicio continuo de salón &amp; pedidos para llevar</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Especial Para Dana -->
+    <section class="section-wrap" id="especial-dana">
+      <div class="dana-showcase">
+        <div class="dana-info">
+          <span class="badge-gf">100% Sin Gluten · Con Chocolate, Azúcar &amp; Fresa</span>
+          <h2>Creación Estrella: <em>“Para Dana”</em></h2>
+          <p class="dana-lead">
+            Diseñado especialmente para los paladares más exigentes: una base densa tipo brownie fudge de chocolate oscuro 70% elaborada con harina de almendra fina y azúcar mascabado, coronada con crema chantilly sedosa, fresas frescas caramelizadas y suspiros crujientes de cacao.
+          </p>
+          <div class="dana-actions">
+            <button class="btn-primary" id="addDanaBtn" type="button">Agregar “Para Dana” ($135 MXN)</button>
+            <button class="btn-outline" id="openDanaRecipeBtn" type="button">Ver Receta Completa</button>
+          </div>
+        </div>
+
+        <div class="dana-card-preview">
+          <svg width="230" height="190" viewBox="0 0 230 190" fill="none" aria-hidden="true">
+            <ellipse cx="115" cy="166" rx="95" ry="15" fill="#E5D1B0" stroke="#C59B5F" stroke-width="1.5"/>
+            <rect x="46" y="112" width="138" height="44" rx="8" fill="#321B13" stroke="#1E0F0A" stroke-width="2"/>
+            <rect x="46" y="102" width="138" height="13" rx="6" fill="#FFF9F1" stroke="#E5D1B0" stroke-width="1.2"/>
+            <path d="M44 102C44 96 186 96 186 102C186 109 175 114 169 107C163 115 150 115 144 107C138 115 125 115 119 107C113 115 100 115 94 107C88 115 75 115 69 107C63 114 44 109 44 102Z" fill="#22110B"/>
+            <!-- Fresas brillantes -->
+            <path d="M68 98C68 84 78 76 84 76C90 76 100 84 100 98C100 104 68 104 68 98Z" fill="#B52B3B"/>
+            <path d="M77 76L84 82L91 76" stroke="#4D6B45" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M100 96C100 81 110 72 116 72C122 72 132 81 132 96C132 103 100 103 100 96Z" fill="#C93345"/>
+            <path d="M109 72L116 78L123 72" stroke="#4D6B45" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M132 98C132 84 142 76 148 76C154 76 164 84 164 98C164 104 132 104 132 98Z" fill="#B52B3B"/>
+            <path d="M141 76L148 82L155 76" stroke="#4D6B45" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <span class="preview-note">Libre de trigo · Endulzado con azúcar de caña</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrina de Pastelería y Cafetería -->
+    <section class="section-wrap" id="vitrina">
+      <div class="section-header">
+        <span class="script-accent section-script">Nuestra Carta del Día</span>
+        <h2>Vitrina de Repostería &amp; Barra de Café</h2>
+        <p>Selecciona cualquier pieza para conocer sus notas de cata, maridaje recomendado o añadirla a tu pedido.</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-pills" id="filterPills">
+          <button class="pill active" data-filter="todos" type="button">Todos</button>
+          <button class="pill" data-filter="dana" type="button">Especial Dana (Sin Gluten)</button>
+          <button class="pill" data-filter="pasteles" type="button">Pasteles &amp; Tartas</button>
+          <button class="pill" data-filter="panaderia" type="button">Bollería Francesa</button>
+          <button class="pill" data-filter="cafe" type="button">Barra de Café</button>
+        </div>
+
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Buscar postre, fresa, café, sin gluten..."
+          aria-label="Buscar en la vitrina"
+        />
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- Taller de Pasteles Personalizados -->
+    <section class="section-wrap" id="taller">
+      <div class="section-header">
+        <span class="script-accent section-script">Atelier Sur Mesure</span>
+        <h2>Taller de Pasteles Personalizados</h2>
+        <p>Configura tu pastel artesanal y visualízalo en tiempo real antes de agregarlo a tu cajita.</p>
+      </div>
+
+      <div class="builder-box">
+        <form class="builder-form" id="cakeBuilderForm">
+          <div class="form-group">
+            <label for="cakeSize">1. Tamaño del Pastel</label>
+            <select id="cakeSize">
+              <option value="520" data-label="Chico (8-10 porciones)">Chico (8–10 porciones) — $520 MXN</option>
+              <option value="780" data-label="Mediano (15-18 porciones)">Mediano (15–18 porciones) — $780 MXN</option>
+              <option value="1050" data-label="Grande (25-30 porciones)">Grande (25–30 porciones) — $1,050 MXN</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="cakeSponge">2. Bizcocho Base</label>
+            <select id="cakeSponge">
+              <option value="Chocolate Belga 70%">Chocolate Belga 70%</option>
+              <option value="Almendra & Cacao Sin Gluten (Estilo Dana)">Almendra &amp; Cacao Sin Gluten (Estilo Dana)</option>
+              <option value="Vainilla de Papantla">Vainilla de Papantla</option>
+              <option value="Café Espresso & Nuez">Café Espresso &amp; Nuez</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="cakeFilling">3. Relleno Artesanal</label>
+            <select id="cakeFilling">
+              <option value="Fresas Frescas & Crema Chantilly">Fresas Frescas &amp; Crema Chantilly</option>
+              <option value="Ganache de Chocolate Oscuro">Ganache de Chocolate Oscuro</option>
+              <option value="Caramelo Salado & Avellana">Caramelo Salado &amp; Avellana</option>
+              <option value="Crema de Mascarpone & Café">Crema de Mascarpone &amp; Café</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="cakeFrosting">4. Cobertura Vintage</label>
+            <select id="cakeFrosting">
+              <option value="#FFF8EE" data-name="Crema Chantilly Marfil">Crema Chantilly Marfil</option>
+              <option value="#3B2118" data-name="Ganache Cacao Intenso">Ganache Cacao Intenso</option>
+              <option value="#D99B9B" data-name="Betún de Fresa Natural">Betún de Fresa Natural</option>
+              <option value="#C89D66" data-name="Crema de Caramelo Tostado">Crema de Caramelo Tostado</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="cakeMessage">5. Dedicatoria en Placa de Chocolate</label>
+            <input type="text" id="cakeMessage" maxlength="32" placeholder="Ej. Feliz Cumpleaños Dana" />
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Agregar Pastel Personalizado (<span id="builderPrice">$520</span> MXN)
+          </button>
+        </form>
+
+        <div class="builder-preview">
+          <svg id="cakePreviewSvg" width="260" height="220" viewBox="0 0 260 220" fill="none">
+            <ellipse cx="130" cy="190" rx="110" ry="18" fill="#E5D1B0" stroke="#C59B5F" stroke-width="2"/>
+            <rect id="cakeBodyShape" x="55" y="102" width="150" height="76" rx="12" fill="#FFF8EE" stroke="#C59B5F" stroke-width="2"/>
+            <path d="M55 138H205" stroke="#B85D3B" stroke-width="4" stroke-dasharray="6 4"/>
+            <ellipse id="cakeTopShape" cx="130" cy="102" rx="75" ry="16" fill="#FFF8EE" stroke="#C59B5F" stroke-width="2"/>
+            <!-- Fresas decorativas -->
+            <circle cx="102" cy="98" r="8" fill="#B52B3B"/>
+            <circle cx="130" cy="95" r="9" fill="#B52B3B"/>
+            <circle cx="158" cy="98" r="8" fill="#B52B3B"/>
+            <!-- Placa -->
+            <rect x="82" y="148" width="96" height="22" rx="5" fill="#2E1D16" stroke="#C59B5F" stroke-width="1"/>
+            <text id="cakeTextPreview" x="130" y="162" text-anchor="middle" fill="#FAF4EB" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic">
+              Maison Caramel
+            </text>
+          </svg>
+          <p class="builder-summary" id="builderSummary">
+            Chico (8–10 porciones) · Chocolate Belga 70% · Fresas Frescas &amp; Crema Chantilly
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <strong>Maison Caramel — Pastelería &amp; Cafetería Artesanal</strong>
+      <p>Calle de los Tilares 48, Barrio Antiguo · Abierto todos los días de 7:30 a 21:00 hrs</p>
+    </div>
+  </footer>
+
+  <!-- Modal Detalle Producto / Receta -->
+  <div class="modal-backdrop" id="infoModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Cerrar">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Drawer Carrito -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Tu Cajita Dulce</h3>
+      <button class="modal-close" id="closeCartBtn" type="button" aria-label="Cerrar carrito">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItemsList"></div>
+    <div class="cart-footer">
+      <div class="cart-shipping" id="shippingNote">Agrega $450 MXN para envío sin costo.</div>
+      <div class="cart-total-row">
+        <span>Total estimado</span>
+        <strong id="cartTotal">$0 MXN</strong>
+      </div>
+      <button class="btn-primary full-width" id="checkoutWhatsappBtn" type="button">
+        Confirmar Pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- ÚNICO ACCESO A PAY: Gatita negra esponjosa con manchas blancas en la esquina inferior derecha -->
+  <button
+    class="pay-cat-trigger"
+    id="payCatTrigger"
+    type="button"
+    aria-label="Hablar con Pay, la gatita repostera"
+    title="Haz clic para hablar con Pay"
+  >
+    <svg width="96" height="96" viewBox="0 0 120 120" fill="none">
+      <!-- Cola esponjosa -->
+      <path d="M90 88C108 84 114 66 104 56C97 49 88 57 92 67C95 74 88 80 82 82" fill="#1C1917" stroke="#0F0D0C" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="104" cy="57" r="5" fill="#FAF4EB"/>
+
+      <!-- Cuerpo esponjoso negro con pecho blanco -->
+      <path d="M32 98C28 80 38 64 60 64C82 64 92 80 88 98C86 106 34 106 32 98Z" fill="#1C1917"/>
+      <!-- Pechera blanca esponjosa -->
+      <path d="M47 68C52 66 68 66 73 68C76 79 71 93 60 95C49 93 44 79 47 68Z" fill="#FFFDF9"/>
+      <!-- Patitas delanteras con puntas blancas -->
+      <ellipse cx="47" cy="100" rx="8" ry="6" fill="#FFFDF9" stroke="#1C1917" stroke-width="1.5"/>
+      <ellipse cx="73" cy="100" rx="8" ry="6" fill="#FFFDF9" stroke="#1C1917" stroke-width="1.5"/>
+
+      <!-- Moñito terracota vintage -->
+      <path d="M51 67L60 71L51 75V67Z" fill="#B85D3B"/>
+      <path d="M69 67L60 71L69 75V67Z" fill="#B85D3B"/>
+      <circle cx="60" cy="71" r="2.5" fill="#E8BA7A"/>
+
+      <!-- Orejitas -->
+      <path d="M33 44L29 21L48 33Z" fill="#1C1917"/>
+      <path d="M35 40L33 26L44 34Z" fill="#E2A39B"/>
+      <path d="M87 44L91 21L72 33Z" fill="#1C1917"/>
+      <path d="M85 40L87 26L76 34Z" fill="#E2A39B"/>
+
+      <!-- Cabeza esponjosa -->
+      <path d="M27 50C27 33 41 25 60 25C79 25 93 33 93 50C93 64 79 71 60 71C41 71 27 64 27 50Z" fill="#1C1917"/>
+      <!-- Pelaje esponjoso en mejillas -->
+      <path d="M25 51L21 48L26 45L23 41L29 40" stroke="#1C1917" stroke-width="3" stroke-linecap="round"/>
+      <path d="M95 51L99 48L94 45L97 41L91 40" stroke="#1C1917" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Mancha blanca característica en ojo izquierdo y hocico -->
+      <path d="M35 47C35 39 43 35 50 39C54 42 54 51 58 53C64 54 71 57 70 63C68 68 49 69 40 63C35 59 35 52 35 47Z" fill="#FFFDF9"/>
+
+      <!-- Gorrito de chef panadero inclinado -->
+      <g transform="rotate(-10 62 22)">
+        <path d="M46 24C43 17 49 11 55 13C58 9 66 9 69 13C75 11 81 17 78 24H46Z" fill="#FFFBF4" stroke="#C59B5F" stroke-width="1.4"/>
+        <rect x="47" y="23" width="30" height="5" rx="2" fill="#F2E6D5" stroke="#C59B5F" stroke-width="1.2"/>
+      </g>
+
+      <!-- Ojos ámbar expresivos -->
+      <g class="cat-eyes">
+        <ellipse cx="45" cy="48" rx="4.5" ry="5.2" fill="#D98A2B"/>
+        <circle cx="45" cy="48" r="2.3" fill="#171210"/>
+        <circle cx="43.5" cy="46.2" r="1.3" fill="#FFFFFF"/>
+
+        <ellipse cx="75" cy="48" rx="4.5" ry="5.2" fill="#D98A2B"/>
+        <circle cx="75" cy="48" r="2.3" fill="#171210"/>
+        <circle cx="73.5" cy="46.2" r="1.3" fill="#FFFFFF"/>
+      </g>
+
+      <!-- Naricita rosa y boquita -->
+      <path d="M57.5 55.5C57.5 54.3 62.5 54.3 62.5 55.5C62.5 56.8 60 58.3 60 58.3C60 58.3 57.5 56.8 57.5 55.5Z" fill="#D97B84"/>
+      <path d="M55 60.5C57 62.5 59 61.5 60 59.5C61 61.5 63 62.5 65 60.5" stroke="#2E1D16" stroke-width="1.5" stroke-linecap="round"/>
+
+      <!-- Bigotes -->
+      <path d="M33 54L20 52M33 58L20 60M87 54L100 52M87 58L100 60" stroke="#C59B5F" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <!-- Ventana de Chat de Pay -->
+  <section class="pay-chat-window" id="payChatWindow" aria-hidden="true">
+    <div class="pay-chat-header">
+      <div class="pay-chat-title">
+        <strong>Pay · Gatita Barista &amp; Repostera</strong>
+        <span>En línea en Maison Caramel</span>
+      </div>
+      <button class="modal-close light" id="closePayChatBtn" type="button" aria-label="Cerrar chat">&times;</button>
+    </div>
+
+    <div class="pay-chat-messages" id="payChatMessages">
+      <div class="msg bot">
+        ¡Miau! Soy <strong>Pay</strong>, la gatita anfitriona de Maison Caramel. Puedo recomendarte cafés, maridajes o compartirte la receta sin gluten con chocolate y fresa que preparamos <em>Para Dana</em>. ¿Qué se te antoja hoy?
+      </div>
+    </div>
+
+    <div class="pay-quick-prompts" id="payQuickPrompts">
+      <button type="button" data-prompt="Cuéntame del postre Para Dana y su receta sin gluten">Postre “Para Dana”</button>
+      <button type="button" data-prompt="¿Qué café me recomiendas para acompañar chocolate y fresa?">Maridaje de café</button>
+      <button type="button" data-prompt="¿Cuáles son los postres más pedidos hoy?">Favoritos de hoy</button>
+    </div>
+
+    <form class="pay-chat-form" id="payChatForm">
+      <input type="text" id="payChatInput" placeholder="Escríbele a Pay..." autocomplete="off" required />
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
